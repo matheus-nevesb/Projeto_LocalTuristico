@@ -1,0 +1,106 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #F5F4F0;
+  font-family: 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+h5{
+  color: #E1624F;
+}
+
+h1, h2, h3{
+  color: #1B1B1B;
+  font-weight: bold;
+}
+
+h4{
+  color: #333333;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+h5{
+  font-size: 16px;
+  font-weight: bold;
+}
+
+h1{
+  font-size: 36px;
+  margin-bottom: 40px;
+}
+
+header p {
+  color: #333333;
+  font-style: italic;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+h3{
+  margin-bottom: 4px;
+}
+
+header h5{
+  margin-bottom: 8px;
+}
+
+main h5{
+  margin-bottom: 2px;
+  margin-top: 64px;
+}
+
+.imagemdestino {
+  width: 100%;
+  height: auto;
+  margin-bottom: 20px;
+  margin-top: 48px;
+}
+
+ul{
+  color: #0C51A7;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+#yongdusan{
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 40px;
+}
+
+#yongdusan li:nth-child(1){
+  color: #591B98;
+}
+
+#yongdusan li:nth-child(2){
+  color: #E5245E;
+}
+
+#yongdusan li:nth-child(3){
+  color: #E95E10;
+}
+
+#encerramento{
+  color: #333333;
+  font-size: 16px;
+  text-align: center;
+  margin-top: 40px;
+}
+
+#copyright{
+  color: #333333;
+  font-family: 'Alice', cursive;
+  font-size: 16px;
+  text-align: center;
+  margin-top: 103px;
+  margin-bottom: 48px;
+}
+
+footer img{
+  vertical-align: middle;
+}
